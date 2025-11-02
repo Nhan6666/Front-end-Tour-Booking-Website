@@ -1,20 +1,15 @@
 import { useEffect } from "react";
 import AOS from "aos";
-import Viewer from "viewerjs";
 import JustValidate from "just-validate";
 import "aos/dist/aos.css";
 import "viewerjs/dist/viewer.css";
 import "../assets/css/style.css";
+import { Link } from "react-router-dom";
 
 export default function TourList() {
   useEffect(() => {
     // Khởi tạo AOS
     AOS.init();
-
-    // ViewerJS cho ảnh sản phẩm
-    const tourImages = document.querySelectorAll(".inner-image");
-    tourImages.forEach((imgBox) => new Viewer(imgBox));
-
     // Form Validate cho email
     const emailForm = document.querySelector("#email-form");
     if (emailForm) {
@@ -148,15 +143,15 @@ export default function TourList() {
               <div className="inner-list-tour">
                 {[...Array(6)].map((_, i) => (
                   <div className="product-item" key={i}>
-                    <a href="#" className="inner-image">
-                      <img src="images/product-1.png" alt="" />
-                    </a>
+                    <Link to="/tour-detail" className="inner-image">
+                      <img src="images/product-1.png" alt="Tour" />
+                    </Link>
                     <div className="inner-discount">
                       <i className="fa-solid fa-bolt"></i> GIẢM -30%
                     </div>
                     <div className="inner-content">
                       <h3 className="inner-title">
-                        <a href="#">Hà Nội – Lào Cai – SaPa 4N3Đ</a>
+                        <Link to="/tour-detail">Hà Nội – Lào Cai – SaPa 4N3Đ</Link>
                       </h3>
                       <div className="inner-prices">
                         <div className="inner-price-old">13.650.000<span className="inner-unit">đ</span></div>
@@ -185,13 +180,17 @@ export default function TourList() {
                 ))}
               </div>
 
-              {/* Phân trang */}
               <div className="pagination">
-                <button><i className="fa-solid fa-angles-left"></i></button>
-                {[1, 2, 3, 4].map((n) => (
-                  <button key={n} className={n === 1 ? "active" : ""}>{n}</button>
-                ))}
-                <button><i className="fa-solid fa-angles-right"></i></button>
+                <button>
+                  <i className="fa-solid fa-angles-left"></i>
+                </button>
+                <button className="active">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>4</button>
+                <button>
+                  <i className="fa-solid fa-angles-right"></i>
+                </button>
               </div>
             </div>
           </div>

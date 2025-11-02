@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import { useEffect } from "react";
 import TopHeader from "./components/TopHeader";
 import Header from "./components/Header";
+import ScrollToTop from "./components/ScrollToTop";
 import Footer from "./components/Footer";
 import BoxContact from "./components/BoxContact";
 import Home from "./pages/Home";
@@ -25,6 +26,7 @@ export default function App() {
     <>
       <TopHeader />
       <Header />
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/tours-list" element={<TourList />} />

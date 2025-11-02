@@ -287,7 +287,7 @@ export default function Home() {
                         </div>
                         <div className="inner-content">
                           <h3 className="inner-title">
-                            <a href="#">Hà Nội – Lào Cai – SaPa 4N3Đ</a>
+                            <Link to="/tour-detail">Hà Nội – Lào Cai – SaPa 4N3Đ</Link>
                           </h3>
                           <div className="inner-prices">
                             <div className="inner-price-old">
@@ -376,7 +376,7 @@ export default function Home() {
                 </div>
                 <div className="inner-content">
                   <h3 className="inner-title">
-                    <a href="#">Hà Nội – Lào Cai – SaPa 4N3Đ</a>
+                    <Link to="/tour-detail">Hà Nội – Lào Cai – SaPa 4N3Đ</Link>
                   </h3>
                   <div className="inner-prices">
                     <div className="inner-price-old">
@@ -413,9 +413,14 @@ export default function Home() {
             ))}
           </div>
           <div className="inner-button">
-            <a href="/tours-list" className="button-outline" data-aos="fade-up" data-aos-duration="800">
+            <Link
+              to="/tours-list"
+              className="button-outline"
+              data-aos="fade-up"
+              data-aos-duration="800"
+            >
               Xem tất cả
-            </a>
+            </Link>
           </div>
         </div>
       </div>
@@ -448,7 +453,7 @@ export default function Home() {
                 </div>
                 <div className="inner-content">
                   <h3 className="inner-title">
-                    <a href="#">Hà Nội – Lào Cai – SaPa 4N3Đ</a>
+                    <Link to="/tour-detail">Hà Nội – Lào Cai – SaPa 4N3Đ</Link>
                   </h3>
                   <div className="inner-prices">
                     <div className="inner-price-old">
@@ -485,9 +490,14 @@ export default function Home() {
             ))}
           </div>
           <div className="inner-button" data-aos="fade-up" data-aos-duration="800">
-            <a href="/tours-list" className="button-outline">
+            <Link
+              to="/tours-list"
+              className="button-outline"
+              data-aos="fade-up"
+              data-aos-duration="800"
+            >
               Xem tất cả
-            </a>
+            </Link>
           </div>
         </div>
       </div>
